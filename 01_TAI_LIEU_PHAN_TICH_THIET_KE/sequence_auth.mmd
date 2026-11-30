@@ -1,0 +1,19 @@
+sequenceDiagram
+ actor S as Thí sinh
+ participant W as React
+ participant A as FastAPI
+ participant V as Vision Service
+ participant D as PostgreSQL
+ S->>W: Consent + bật webcam
+ W->>A: Yêu cầu xác thực
+ A->>D: Kiểm tra consent và enrollment
+ W->>V: Gửi frame theo chính sách
+ V-->>A: Face/liveness/embedding result
+ A->>A: So khớp ngưỡng
+ alt Đạt
+ A->>D: Ghi xác thực thành công
+ A-->>W: Cho phép vào thi
+ else Không đạt
+ A->>D: Ghi lần thử
+ A-->>W: Retry hoặc giám thị xác minh
+ end

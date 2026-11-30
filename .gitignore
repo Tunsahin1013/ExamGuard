@@ -1,0 +1,35 @@
+
+# Environment variables - secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Node.js
+node_modules/
+dist/
+build/
+coverage/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded/generated storage
+storage/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

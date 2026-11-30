@@ -1,0 +1,6 @@
+flowchart TB
+ Web[React + TypeScript] -->|HTTPS REST / WebSocket| API[FastAPI]
+ Web -->|WebRTC| Cam[Webcam]
+ API --> DB[(PostgreSQL)]
+ API --> AI[Python Vision Service / OpenCV]
+ AI --> Store[(Evidence Storage)]

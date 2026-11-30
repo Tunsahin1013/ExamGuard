@@ -1,0 +1,1 @@
+Chỉ sử dụng ảnh người tự nguyện cung cấp và đã đồng ý rõ ràng. Không commit ảnh sinh trắc học lên Git.
